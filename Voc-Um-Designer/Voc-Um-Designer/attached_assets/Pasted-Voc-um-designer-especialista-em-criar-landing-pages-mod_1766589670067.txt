@@ -1,0 +1,203 @@
+Você é um designer especialista em criar landing pages modernas e profissionais para negócios de criação de sites, lojas virtuais e landing pages.
+Quero um site completo, em página única, para meu negócio chamado Riquelme Web.
+
+Referência visual: use como inspiração um layout moderno em dark mode, com fundo em roxo escuro e detalhes em roxo/neon, parecido com landing pages futuristas de agências digitais, com cards de serviços, tipografia forte e botões chamativos.
+​
+
+Logo: use uma logo minimalista com a letra R (vou substituir depois pela minha logo oficial).
+
+Estrutura do site
+Seção 1 – Hero (apresentação inicial)
+
+Layout: 2 colunas.
+
+Fundo: gradiente roxo escuro com detalhes em roxo/lilás.
+
+Coluna esquerda:
+
+Logo pequena no topo: “Riquelme Web”.
+
+Título H1 forte, em português, algo como:
+
+“Eleve o seu negócio com um site profissional”
+
+Subtítulo explicando o que faço:
+
+“Criação de sites, lojas virtuais e landing pages sob medida para aumentar suas vendas e presença online.”
+
+Dois botões principais:
+
+Botão 1 (principal, cor destaque roxo/rosa): “Fazer meu orçamento”
+
+Botão 2 (secundário, com borda): “Ver exemplos de sites”
+
+Coluna direita:
+
+Ilustração ou mockup de telas de site em um notebook e celular, mostrando que são responsivos.
+
+Seção 2 – Por que ter um site ou loja online
+
+Fundo: branco ou roxo bem claro para contraste.
+
+Título H2: “Por que seu negócio precisa estar online?”
+
+Subtítulo curto.
+
+Layout em 3 ou 4 cards explicando benefícios, por exemplo:
+
+Card 1: “Mais confiança e credibilidade” – texto curto explicando que um site profissional passa seriedade.
+
+Card 2: “Vendas todos os dias” – fale de vender mesmo fora do horário comercial com uma loja virtual.
+
+Card 3: “Você aparece no Google” – mencione otimização básica para buscas.
+
+Card 4: “Atendimento mais organizado” – formulários, WhatsApp integrado etc.
+
+Ícones simples estilo outline em cada card.
+
+Seção 3 – Por que escolher a Riquelme Web
+
+Fundo: roxo escuro novamente.
+
+Título H2: “Por que escolher a Riquelme Web?”
+
+Três ou quatro colunas com diferenciais, em formato de cards:
+
+“Sites rápidos e responsivos” – funcionam bem em celular, tablet e computador.
+
+“Foco em conversão” – páginas pensadas para gerar mais cliques, contatos e vendas.
+
+“Atendimento humano e transparente” – explico tudo de forma simples, sem termos complicados.
+
+“Suporte após a entrega” – breve período de suporte incluso.
+
+Incluir um pequeno texto destacando que faço tudo personalizado para o negócio da pessoa.
+
+Seção 4 – Modelos e planos base (templates)
+
+Fundo: claro.
+
+Título H2: “Veja como o meu trabalho funciona”
+
+Subtítulo: “Modelos prontos para você entender valores e o que está incluso.”
+
+Crie uma grade com 3 ou 4 cards de “planos base”, por exemplo:
+
+Plano 1 – “Site institucional simples”
+
+Ideal para pequenas empresas e profissionais autônomos.
+
+Lista de itens: até X seções, contato via WhatsApp, página responsiva etc.
+
+Preço base (ex.: “a partir de R$ X,XX”).
+
+Plano 2 – “Landing page de vendas”
+
+Focada em capturar leads ou vender um único produto/serviço.
+
+Plano 3 – “Loja virtual”
+
+Carrinho, catálogo, meios de pagamento, etc.
+
+Em cada card, coloque um botão “Ver detalhes” ou “Quero este modelo”.
+
+Deixe claro em um texto abaixo: “Valores podem variar conforme a complexidade. Todos os projetos são personalizados.”
+
+Seção 5 – CTA forte: Faça seu orçamento
+
+Fundo: gradiente roxo chamativo.
+
+Título H2 com frase de impacto, por exemplo:
+
+“Não fique ultrapassado: leve seu negócio para o digital.”
+
+Ou “Seu concorrente já está online. E você?”
+
+Parágrafo curto explicando que desenvolvo sites personalizados com a identidade visual do cliente.
+
+Um botão grande: “Quero meu site profissional” levando para a parte de formulário/agendamento.
+
+Seção 6 – Perguntas frequentes (FAQ)
+
+Fundo: claro.
+
+Título H2: “Perguntas frequentes”
+
+Crie um acordeão com 6 a 8 perguntas, por exemplo:
+
+“Em quanto tempo meu site fica pronto?”
+
+“Quais informações eu preciso enviar?”
+
+“Você também cuida da hospedagem e domínio?”
+
+“Posso pedir alterações depois de aprovado?”
+
+“Você faz integração com WhatsApp e redes sociais?”
+
+“Quais formas de pagamento você aceita?”
+
+Seção 7 – Agendamento e contato
+
+Fundo: roxo escuro elegante.
+
+Título H2: “Agende seu orçamento ou tire suas dúvidas”
+
+Incluir:
+
+Um formulário com campos: nome, e‑mail, WhatsApp, tipo de projeto (site, loja virtual, landing page), orçamento aproximado e campo de mensagem.
+
+Texto chamando para conversar: “Preencha o formulário ou clique no botão abaixo para falar comigo no WhatsApp.”
+
+Botão secundário: “Falar pelo WhatsApp”.
+
+Rodapé simples com:
+
+Logo Riquelme Web.
+
+Direitos autorais.
+
+Links rápidos: Início, Benefícios, Planos, FAQ, Contato.
+
+Estilo geral
+Visual moderno, profissional e confiável.
+
+Paleta: roxo escuro como cor principal, com detalhes em roxo claro, rosa e branco para contraste.
+
+Tipografia: título forte em sans‑serif moderna, subtítulos limpos e legíveis.
+
+Botões com cantos arredondados, sombras suaves e animação de hover.
+
+Layout totalmente responsivo para desktop, tablet e celular.
+
+Código em React + Tailwind CSS (ou HTML + Tailwind), bem organizado em seções.
+​
+
+Sugestão de estrutura em código (React + Tailwind)
+Você pode pedir para a IA gerar o código já baseado no prompt acima, mas aqui vai um esqueleto para orientar:
+
+App.jsx
+
+<Header />
+
+<Hero />
+
+<Benefits /> (Por que ter um site/loja)
+
+<WhyRiquelmeWeb />
+
+<PlansTemplates />
+
+<BigCTA />
+
+<FAQ />
+
+<ContactBooking />
+
+<Footer />
+
+Peça explicitamente algo como:
+
+“Gere o código completo em React + Tailwind seguindo exatamente essa estrutura de componentes, com textos em português do Brasil, pronto para eu copiar e colar em um projeto Vite + Tailwind.”
+
+Construtores com IA como Replit Design Mode aceitam prompts que descrevem layout, seções, estilo e tecnologia desejada.
